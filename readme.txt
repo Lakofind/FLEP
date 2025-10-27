@@ -1,8 +1,5 @@
-1¡¢m3e-baseÄ£ĞÍ¿ÉÒÔÖ±½ÓÈ¥·şÎñÆ÷sjcÎÄ¼ş¼Ğ¸´ÖÆÒ»·İ£¬¾ßÌåÂ·¾¶ÊÇ£ºsjc/WTOchat/model/m3e-base
-2¡¢0-data_store_recrusive_all_qa.pyÎÄ¼şÊÇÊı¾İ´¦ÀíÎÄ¼ş£¬½«qaÎÊ´ğ¶ÔÊı¾İÇ¶Èë½øchromaÊı¾İ¿âÖĞ
-ÖØµãĞèÒªĞŞ¸Ä¸ÃÎÄ¼şµÄÒÔÏÂ´úÂë£º
-line80£ºfolder_path2 = r'./data/knowledge/qa'£¬Â·¾¶ĞèÒªĞŞ¸Ä³É×Ô¼º¶ÔÓ¦µÄÂ·¾¶
-line83£ºmodelÂ·¾¶
-line97£ºchromaÊı¾İ¿â´æ´¢µÄÂ·¾¶
-3¡¢RAG.pyÎÄ¼şÊÇRAGµÄ´¦Àíº¯Êı£¬Ö÷ÒªÊÇ ¼ÓÔØchromaÊı¾İ¿â ºÍ ¼ìË÷Êı¾İ Á½¸ö¹ı³Ì¡£
-¶ÔÓ¦Â·¾¶Ö»ÒªĞŞ¸ÄÁË¼´¿É
+Our work directly addresses three data-management challenges that are core to the ICDE community:
+Converting raw, unstructured data into clean, identity-labeled Q&A pairs.
+Partitioning this corpus by role and maintaining role-consistency at query time which like fine-grained access control and provenance-aware query routing.
+Doing so under GPU constraints with LoRA, contributing a reproducible, low-cost pipeline for domain-specific model adaptation over large text corpora.
+Our principled contribution is a multi-agent retrieval-generation framework in which each agent is a LoRA-finetuned shard of a base LLM that (i) encodes role-specific schema, terminology and phraseology, and (ii) is dynamically selected by a lightweight router that treats user questions as continuous â€œqueriesâ€ over a partitioned semantic knowledge base. We show that this design yields 30-50% higher R-N/BLEU scores than RAG over the same corpus, demonstrating that parameter-efficient fine-tuning can outperform traditional retrieve-then-generate pipelines when domain expression logic is dense and stable . Finally, we release the cleaned, identity-annotated Q&A corpus and LoRA adapters as a benchmark for future data-management research on role-aware text systems.
